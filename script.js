@@ -33,8 +33,8 @@ const CONFIG = {
 
   // ----- Text -----
   introText: "There's a little surprise for you...",
-  message: "For the my cute sister❤️",
-  secondaryMessage: "BE HAPPY. TAKE CARE",
+  message: "For the My Madam Jii❤️",
+  secondaryMessage: "BE HAPPY. TAKE CARE. Love you❤️❤️",
   showSecondaryMessage: true,
 
   // ----- Features -----
